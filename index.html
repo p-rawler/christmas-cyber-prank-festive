@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b92f42">
+<meta name="description" content="A joyful Christmas surprise and a friendly reminder to stay safe online.">
+<title>A Christmas Surprise! 🎄</title>
+<style>
+:root{--red:#c93649;--red2:#a92339;--green:#176342;--green2:#0d4b32;--gold:#f6d98b;--cream:#fff9ed;--ink:#25372d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:linear-gradient(135deg,#fff3dd,#fce8dc 48%,#e5f4e8);overflow-x:hidden}
+button{font:inherit;cursor:pointer}.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}.flake{position:absolute;top:-20px;color:#fff;font-size:13px;text-shadow:0 1px 4px #b6c8b9;animation:fall linear infinite}@keyframes fall{to{transform:translate(24px,110vh) rotate(360deg)}}
+.top{height:46px;background:var(--green);display:flex;justify-content:space-around;align-items:center;color:var(--gold);font-size:19px;box-shadow:0 3px 0 rgba(0,0,0,.08)}
+.wrap{width:min(100% - 30px,720px);margin:auto;position:relative;z-index:1}
+header{text-align:center;padding:36px 0 10px}.tag{display:inline-block;background:#fff;border:1px solid #ead7b6;border-radius:99px;padding:8px 14px;color:var(--green);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:clamp(2.9rem,11vw,5.2rem);line-height:.98;letter-spacing:-.055em;color:var(--red);margin:18px 0 12px;text-shadow:0 3px 0 #fff}
+h1 span{display:block;color:var(--green);font-style:italic}.intro{max-width:490px;margin:auto;color:#5b695f;line-height:1.65;font-size:1.02rem}
+.card{margin:24px auto 46px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 18px 50px #74442a20;border:1px solid #f0dfc8}
+.art{min-height:210px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 45%,#ffdb92,#f5a75e 55%,#d94c50)}
+.art:before,.art:after{content:"";position:absolute;border:2px solid #ffffff55;border-radius:50%;width:260px;height:260px}.art:after{width:360px;height:360px}
+.gift{position:relative;z-index:1;font-size:6.5rem;filter:drop-shadow(0 12px 8px #74331f44);animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
+.deco{position:absolute;font-size:2rem;filter:drop-shadow(0 3px 3px #8e3b3155)}.d1{left:9%;top:18%}.d2{right:10%;top:18%}.d3{left:17%;bottom:12%}.d4{right:17%;bottom:12%}
+.cardbody{text-align:center;padding:clamp(23px,6vw,40px)}.card h2{font:700 clamp(1.8rem,6vw,2.4rem) Georgia,serif;color:var(--green);margin:0 0 10px}.card p{max-width:460px;margin:auto;color:#657168;line-height:1.7}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:min(100%,340px);min-height:58px;margin-top:24px;padding:14px 20px;border:0;border-radius:16px;background:linear-gradient(110deg,var(--red),#e45c54);color:white;font-weight:850;box-shadow:0 6px 0 var(--red2),0 12px 20px #b92f4230;transition:transform .15s}.cta:hover{transform:translateY(-2px)}.cta:active{transform:translateY(4px);box-shadow:0 2px 0 var(--red2)}
+.small{font-size:.78rem!important;margin-top:16px!important;color:#9aa39c!important}
+.reveal{display:none;margin:24px auto 52px;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 18px 50px #74442a20;border:1px solid #f0dfc8;text-align:center}.reveal.show{display:block;animation:pop .55s ease both}@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.banner{padding:31px 18px 26px;background:linear-gradient(135deg,#fff0d0,#ffe1d6)}.boom{font-size:clamp(3.7rem,14vw,6rem);line-height:1;color:var(--red);font-weight:1000;letter-spacing:-.08em;text-shadow:3px 3px #f6d98b,-2px -2px #fff}.headline{font:900 clamp(1.25rem,5vw,1.8rem) Georgia,serif;color:var(--green);line-height:1.3;margin:12px 0 0}
+.truth{margin:18px;padding:22px 18px;border-radius:18px;background:#eaf6eb;border:1px solid #cce7d0}.truth h3{margin:0 0 8px;color:var(--green);font:700 1.45rem Georgia,serif}.truth p{margin:0;color:#52655a;line-height:1.65}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:11px;padding:0 18px 20px;text-align:left}.tip{background:#fff8ed;border:1px solid #f0e4d2;border-radius:14px;padding:14px;color:#56645b;font-size:.88rem;line-height:1.5}.tip b{display:block;color:var(--red);margin-bottom:4px}
+.closing{padding:5px 22px 27px}.closing h3{font:italic 1.7rem Georgia,serif;color:var(--green);margin:0 0 8px}.closing p{line-height:1.65;color:#5b695f;margin:0}
+.again{margin-top:17px;border:1px solid #d8b76e;color:#89651c;background:#fffaf0;border-radius:12px;padding:11px 16px;font-weight:750}
+footer{text-align:center;color:#748176;font-size:.78rem;line-height:1.6;padding:0 0 28px}
+@media(max-width:440px){.tips{grid-template-columns:1fr}.art{min-height:175px}.wrap{width:min(100% - 24px,720px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="top" aria-hidden="true"><span>✦</span><span>🎄</span><span>✧</span><span>🔔</span><span>✦</span><span>🎄</span><span>✧</span></div>
+<main class="wrap">
+<header>
+<div class="tag">✨ A little Christmas magic ✨</div>
+<h1>Merry <span>Christmas!</span></h1>
+<p class="intro">The most wonderful time of the year is here! Someone has a little surprise waiting for you. Ready to unwrap it?</p>
+</header>
+<section class="card" id="giftCard" aria-label="Christmas gift">
+<div class="art" aria-hidden="true"><span class="deco d1">❄️</span><span class="deco d2">⭐</span><span class="deco d3">🍬</span><span class="deco d4">🔔</span><div class="gift">🎁</div></div>
+<div class="cardbody">
+<h2>A little gift for you</h2>
+<p>May your Christmas be filled with warmth, laughter, delicious treats and the people who make life special. There's one more surprise with your name on it…</p>
+<button class="cta" id="openGift" type="button">🎁 Open your Christmas surprise</button>
+<p class="small">No sign-in, no strings attached — just festive fun. ❤️</p>
+</div>
+</section>
+<section class="reveal" id="reveal" aria-live="polite" aria-labelledby="revealTitle">
+<div class="banner"><div class="boom">BOOM! 💥</div><h2 class="headline" id="revealTitle">JUST LIKE THAT…<br>YOU'VE BEEN HACKED! 🎅</h2></div>
+<div class="truth"><h3>😂 Relax! You're not actually hacked.</h3><p>It's a harmless Christmas prank. But it shows how quickly curiosity can make us click a link before checking where it leads.</p></div>
+<div class="tips">
+<div class="tip"><b>🔍 Check the address</b>Look carefully at a website URL before opening it.</div>
+<div class="tip"><b>👋 Verify the sender</b>Unexpected messages deserve a second look, even if they seem familiar.</div>
+<div class="tip"><b>🔐 Keep details private</b>Never enter passwords or personal information on pages you don't trust.</div>
+<div class="tip"><b>🛑 Pause before clicking</b>Surprise gifts, prizes and urgent messages can be phishing lures.</div>
+</div>
+<div class="closing"><h3>Think before you click.</h3><p>Have a beautiful Christmas and a safe, happy New Year. May your season be merry, bright and scam-free! 🎄❤️</p><button class="again" id="again" type="button">↻ Unwrap the surprise again</button></div>
+</section>
+<footer>Made with ❤️ and a little Christmas mischief.<br>Santa's Cyber Safety Team · No data collected. No devices accessed.</footer>
+</main>
+<script>
+/* Decorative snow only. This page does not collect, transmit, or store visitor data. */
+const snow=document.getElementById('snow');
+for(let i=0;i<32;i++){const f=document.createElement('span');f.className='flake';f.textContent=i%4===0?'✦':'❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*10)+'px';f.style.animationDuration=(9+Math.random()*13)+'s';f.style.animationDelay=(-Math.random()*18)+'s';snow.appendChild(f)}
+const card=document.getElementById('giftCard'),reveal=document.getElementById('reveal');
+document.getElementById('openGift').addEventListener('click',()=>{card.hidden=true;reveal.classList.add('show');reveal.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+document.getElementById('again').addEventListener('click',()=>{reveal.classList.remove('show');card.hidden=false;card.scrollIntoView({behavior:'smooth',block:'center'})});
+</script>
+</body>
+</html>
